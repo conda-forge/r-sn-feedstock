@@ -3,7 +3,7 @@
 
 package:
   name: r-sn
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 144df1ad03d28acd06f1231dd6efa9638db930402818a380b5b0f08eee816218
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
